@@ -1,7 +1,8 @@
 Чтобы Бэкап можно было восстановить на другой машине:
 1. Необходимо на старой машине (PC) скопировать папку LinkPass и полностью заменить ее на новой машине (PC).
-Папки располагаются:
-* Windows: %APPDATA%/LinkPass или C:\Users\папка пользователя\AppData\Roaming\LinkPass
-* macOS: ~/Library/Application Support/LinkPass
-* Linux: ~/.local/share/LinkPass
+
+*Папки располагаются:*
+* Windows: %APPDATA%\LinkPass или C:\Users\папка пользователя\AppData\Roaming\LinkPass
+* macOS: ~\Library\Application Support\LinkPass
+* Linux: ~\.local\share\LinkPass
 Без переноса файлов из со старой машине невозможен, даже если вы установили одинаковый мастер пароль!
